@@ -116,3 +116,6 @@ Then, I added a cutout for usb port and added fillets to the edges:
 ![alt text](JOURNAL_ASSETS/j5_i3.png)
 ![alt text](JOURNAL_ASSETS/j5_i4.png)
 ![alt text](JOURNAL_ASSETS/j5_i5.png)
+
+
+**Total time spent: 0.6 hours**
