@@ -31,14 +31,26 @@ Features:
 
 ## Schematic and PCB:
 
+[Schematic]
 
+![alt text](ASSET/schematic.svg)  
+
+[PCB]
+
+![alt text](ASSET/pcb_B_Cu.svg)  
+![alt text](ASSET/pcb-F_Cu.svg)  
+
+![alt text](ASSET/pcb_3d_front.png)  
+![alt text](ASSET/pcb_3d_back.png)
+
+## Cad
 
 
 
 ## Firmware:
 
 For this macro-pad, I have used [zmk-firmware](https://zmk.dev/docs), visit the link to get more information.  
-I have put the binary file [here](./firmware/).  
+download the binary file from [here](https://github.com/Sappling-Chores/zmk-keyboard-winter/actions/runs/52097986898).  
 If you want to look at the code of the firmware, visit: [sappling-chores/zmk-keyboard-winter](https://github.com/Sappling-Chores/zmk-keyboard-winter)
 
 ## Build and Configuration
