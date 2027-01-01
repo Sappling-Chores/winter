@@ -5,14 +5,16 @@
 ![alt text](ASSET/r1.png)
 
 </div>
-A macropad I built for winters because I hate taking my hands out of the blanket.
+
+Two macropad I built for winter because I hate taking my hands out of the blanket.
 
 Features:
 
+
 * It is very compact and could be carried as keychain. 
+* There are two of it because I want to challenge my brother to a fighting game on his birthday.
 * It features wireless connection with BLE 5.4 capability.
-* It has a 128x32 oled screen which makes the overall experience feedbackish(doesn't mean anything just made the word).
-* It helps you stay lazy and fat all day!!.
+* It has a 128x32 oled screen which makes the overall experience feedbackish(doesn't mean anything just made the word) and cool.
 
 
 # BOM
