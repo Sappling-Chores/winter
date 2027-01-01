@@ -6,7 +6,7 @@
 
 </div>
 
-Two macropad I built for winter because I hate taking my hands out of the blanket.
+Two macropad I built to play games for winter because I hate taking my hands out of the blanket.
 
 Features:
 
